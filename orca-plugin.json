@@ -1,0 +1,90 @@
+{
+  "manifestVersion": 2,
+  "id": "pixel-worlds-pseudorealism",
+  "name": "Pixel Worlds Pseudorealism",
+  "version": "1.0.0",
+  "description": "Four painterly scenes for Orca with silent loops and matching terminal palettes. Watch ripples, moving leaves and a sleeping tabby.",
+  "engines": {
+    "orca": ">=1.4.254"
+  },
+  "execution": "data",
+  "author": {
+    "name": "ZoorG314",
+    "url": "https://github.com/ZoorG314"
+  },
+  "repository": "https://github.com/ZoorG314/pixel-worlds-pseudorealism",
+  "license": "MIT",
+  "icon": "catalog/icon.png",
+  "cover": {
+    "path": "catalog/cover.jpg",
+    "alt": "Pixel Worlds Pseudorealism. A striped cat asleep on a knitted blanket."
+  },
+  "screenshots": [
+    {
+      "path": "catalog/snake.jpg",
+      "alt": "A tangle of snakes with patterned scales with the terminal palette below.",
+      "caption": "SnakeIt"
+    },
+    {
+      "path": "catalog/swamp.jpg",
+      "alt": "A crocodile among lily pads in a moonlit swamp with the terminal palette below.",
+      "caption": "Swamp"
+    },
+    {
+      "path": "catalog/swing.jpg",
+      "alt": "A swing hanging from an old tree in a sunny meadow with the terminal palette below.",
+      "caption": "Noon Swing"
+    },
+    {
+      "path": "catalog/purr.jpg",
+      "alt": "A striped cat asleep on a knitted blanket with the terminal palette below.",
+      "caption": "Catnap"
+    }
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "snake",
+        "title": "SnakeIt",
+        "path": "themes/snake.json"
+      },
+      {
+        "id": "swamp",
+        "title": "Swamp",
+        "path": "themes/swamp.json"
+      },
+      {
+        "id": "swing",
+        "title": "Noon Swing",
+        "path": "themes/swing.json"
+      },
+      {
+        "id": "purr",
+        "title": "Catnap",
+        "path": "themes/purr.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "snake",
+        "title": "SnakeIt",
+        "path": "themes/snake-terminal.json"
+      },
+      {
+        "id": "swamp",
+        "title": "Swamp",
+        "path": "themes/swamp-terminal.json"
+      },
+      {
+        "id": "swing",
+        "title": "Noon Swing",
+        "path": "themes/swing-terminal.json"
+      },
+      {
+        "id": "purr",
+        "title": "Catnap",
+        "path": "themes/purr-terminal.json"
+      }
+    ]
+  }
+}
